@@ -31,7 +31,7 @@
   var REVIEWS = [];
 
   var CONTACTS = {
-    wa: 'https://wa.me/77078962407',
+    wa: 'https://wa.me/77078962704',
     tg: 'https://t.me/DeepFrameWeb'
   };
 
